@@ -55,13 +55,25 @@ function App() {
         onClick={fetchJoke}
         disabled={isLoading}
       >
-        {isLoading ? 'Fetching...' : hasError ? 'Try again' : 'Fetch joke'}
+        {isLoading ? 'Fetching...' : 'Fetch joke'}
       </button>
 
       {hasError && (
-        <p className="joke-error" role="alert">
-          Could not fetch a joke. Try again.
-        </p>
+        <>
+          <p className="joke-error" role="alert">
+            Could not fetch a joke. Try again.
+          </p>
+          <a
+            className="retry-link"
+            href="#retry"
+            onClick={(event) => {
+              event.preventDefault()
+              void fetchJoke()
+            }}
+          >
+            Try again
+          </a>
+        </>
       )}
 
       {joke && (
