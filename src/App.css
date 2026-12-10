@@ -1,0 +1,96 @@
+body {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 4px;
+  background: #202733;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: calc(100vh - 8px);
+  margin: 0;
+  border: 0;
+  background: #f4f4f4;
+}
+
+.joke-app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: min(300px, calc(100vw - 48px));
+  min-height: 136px;
+  margin: auto;
+  padding: 20px 24px 16px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 14%);
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  line-height: 1.4;
+  text-align: center;
+  gap: 8px;
+}
+
+.joke-app h1 {
+  margin: 0;
+  color: #222;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+
+.joke-prompt {
+  margin: 0;
+  color: #666;
+}
+
+.fetch-button {
+  padding: 5px 12px;
+  border: 0;
+  border-radius: 4px;
+  background: #087bfa;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.fetch-button:hover:not(:disabled) {
+  background: #0668d4;
+}
+
+.fetch-button:focus-visible {
+  outline: 2px solid #064fa3;
+  outline-offset: 2px;
+}
+
+.fetch-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.joke-error {
+  margin: 0;
+  color: #c62828;
+}
+
+.joke-result {
+  width: 100%;
+  margin-top: 0;
+  padding: 0;
+  border: 0;
+  color: #111;
+  font-size: 8px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.joke-result p + p {
+  margin-top: 3px;
+  font-weight: 700;
+}
