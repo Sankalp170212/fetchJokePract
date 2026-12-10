@@ -63,16 +63,15 @@ function App() {
           <p className="joke-error" role="alert">
             Could not fetch a joke. Try again.
           </p>
-          <a
+          <button
             className="retry-link"
-            href="#retry"
-            onClick={(event) => {
-              event.preventDefault()
+            type="button"
+            onClick={() => {
               void fetchJoke()
             }}
           >
             Try again
-          </a>
+          </button>
         </>
       )}
 

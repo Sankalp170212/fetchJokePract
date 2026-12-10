@@ -80,7 +80,11 @@ body {
 }
 
 .retry-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
   color: #087bfa;
+  font: inherit;
   cursor: pointer;
   text-decoration: underline;
 }
